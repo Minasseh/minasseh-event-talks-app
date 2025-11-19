@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "category": ["JavaScript", "Web Development"],
+    "description": "A deep dive into the latest trends in JavaScript frameworks and what to expect in the coming years."
+  },
+  {
+    "title": "State Management in Modern Web Apps",
+    "speakers": ["John Smith"],
+    "category": ["State Management", "React"],
+    "description": "Exploring different state management libraries and patterns for building scalable web applications."
+  },
+  {
+    "title": "Building Accessible and Inclusive Web Experiences",
+    "speakers": ["Alice Johnson", "Bob Williams"],
+    "category": ["Accessibility", "UI/UX"],
+    "description": "Learn how to create web applications that are usable by everyone, regardless of their abilities."
+  },
+  {
+    "title": "Lunch Break",
+    "speakers": [],
+    "category": [],
+    "description": "Enjoy a delicious lunch and network with other attendees."
+  },
+  {
+    "title": "The Power of Serverless",
+    "speakers": ["Charlie Brown"],
+    "category": ["Serverless", "Cloud Computing"],
+    "description": "An introduction to serverless architecture and how it can revolutionize the way you build and deploy applications."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox",
+    "speakers": ["Diana Prince"],
+    "category": ["CSS", "Web Design"],
+    "description": "A hands-on workshop to help you master the latest CSS layout techniques."
+  },
+  {
+    "title": "WebAssembly: The Next Frontier",
+    "speakers": ["Bruce Wayne"],
+    "category": ["WebAssembly", "Performance"],
+    "description": "Discover the potential of WebAssembly and how it can bring near-native performance to your web applications."
+  }
+]
